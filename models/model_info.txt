@@ -1,0 +1,14 @@
+BEARING FAULT DETECTION - MODEL INFO
+==================================================
+
+  Class 0: Healthy
+  Class 1: Inner_Race_Fault
+  Class 2: Outer_Race_Fault
+  Class 3: Ball_Bearing_Fault
+
+Float32 Accuracy : 98.74%
+INT8 Accuracy    : 98.60%
+Accuracy Drop    : +0.14%
+Verdict          : EXCELLENT
+Window Size      : 1024
+Model Size       : 13.12 KB
